@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=4">
+  <link rel="stylesheet" href="../styles.css?v=5">
 </head>
 <body>
 
@@ -48,7 +48,7 @@
         <p class="fine">Private beta for US-registered aircraft, Part 91. iPad, iPhone and web.</p>
       </div>
       <div class="hero-devices" aria-hidden="false">
-        <img class="device ipad" src="../images/ipad-dashboard.webp" width="1600" height="1200" alt="M2 on iPad: the N30379 dashboard with a setup checklist, records status reading No overdue items on record, next due annual inspection, and total times.">
+        <img class="device ipad" src="../images/ipad-dashboard.webp" width="1600" height="1200" alt="M2 on iPad: the N30379 dashboard with records status reading No overdue items on record, the oil and filter change due next, total times and open squawks.">
         <img class="device iphone" src="../images/iphone-dashboard.webp" width="700" height="1517" alt="M2 on iPhone: buttons for Tach / Hobbs, Squawk and Log work above the records status and times.">
       </div>
     </div>
@@ -84,25 +84,35 @@
         <div class="feature-copy">
           <h3>Paper in. Checked records out.</h3>
           <p>Each scanned page sits beside what was read from it. Every entry is outlined on the page, so you can check the transcription line by line against the original handwriting or type.</p>
-          <p>Confirm it, correct it, or mark an entry the reader missed by tapping its lines. The scan is kept as the original record; confirmed entries are permanent, and a mistake is fixed with a correcting entry.</p>
+          <p>Confirm it, correct it, or mark an entry the reader missed by tapping its lines. The scan is kept as the original record; confirmed entries are permanent, and a mistake is fixed with a correcting entry. Keep any scan offline on the iPad for the hangar.</p>
         </div>
-        <img class="device ipad" src="../images/ipad-scan-review.webp" width="1600" height="1200" loading="lazy" alt="Scan review on iPad: an engine logbook page with the entry outlined in green, beside the transcribed text of the 2026-08-07 annual inspection entry marked Verified.">
+        <img class="device ipad" src="../images/ipad-scan-review.webp" width="1600" height="1200" loading="lazy" alt="Scan review on iPad: an airframe logbook page with the annual inspection entry outlined in green, beside its transcribed text marked Verified.">
       </article>
 
       <article class="feature">
         <div class="feature-copy">
           <h3>Know what's due, honestly.</h3>
-          <p>Every due item shows both limits: <code>tach 3,310.0 or Feb 20, 2027, whichever first</code>. Total times for airframe and engine, time since major and top overhaul, and the next thing coming up, at a glance.</p>
+          <p>Every due item shows both limits: <code>Tach 460.3 or Mar 28, 2027, whichever comes first</code>. The annual and ELT inspections cite their rules, 14 CFR 91.409(a) and 91.207(d), and an engine overhaul is marked as recommended, not required.</p>
+          <p>Squawks sit above the due list: note one with photos, then fix it or defer it. When the annual comes around, start the inspection from the same screen.</p>
           <p>M2 says <strong class="ok">No overdue items on record</strong>. It never says "airworthy" or "legal to fly": airworthiness is determined by you and your IA.</p>
         </div>
-        <img class="device ipad" src="../images/ipad-dashboard.webp" width="1600" height="1200" loading="lazy" alt="Aircraft dashboard on iPad with the setup checklist, records status, next due item and total times.">
+        <img class="device ipad" src="../images/ipad-due-list.webp" width="1600" height="1200" loading="lazy" alt="Aircraft dashboard on iPad: open squawks with Fix it and Defer buttons above a due list of oil and filter change, ELT inspection, annual inspection and engine overhaul, each marked OK.">
+      </article>
+
+      <article class="feature reverse">
+        <div class="feature-copy">
+          <h3>A logbook for every component.</h3>
+          <p>Airframe, engine, propeller and squawk logbooks each keep their own entries and times: time since new, since major and top overhaul, or since installed for a propeller.</p>
+          <p>M2 reads the oil change interval and recommended TBO from the engine maker's documents and shows where you stand: <code>1,117.2 of 1,800 h · 682.8 left</code>. A maker's TBO isn't mandatory under Part 91, so you can change it, and M2 never decides whether the engine is airworthy.</p>
+        </div>
+        <img class="device ipad" src="../images/ipad-engine-logbook.webp" width="1600" height="1200" loading="lazy" alt="Engine logbook on iPad: time since new, since major overhaul and since top overhaul, an oil change interval of 25 hours or 4 months, and a recommended overhaul at 1,800 hours with 682.8 hours left.">
       </article>
 
       <article class="feature reverse">
         <div class="feature-copy">
           <h3>Do your own preventive maintenance, by the book.</h3>
           <p>M2 checks that the aircraft is flown under Part 91 and that your pilot certificate is on your profile, then lists the 31 preventive maintenance tasks of 14 CFR Part 43 Appendix A(c) that an owner-pilot may do.</p>
-          <p>Pick a task, or search for what you did, and log it with its reference. You sign the entry with your finger or Apple Pencil.</p>
+          <p>Pick a task, or search for what you did, and log it with its reference. Tasks on the due list show when they're next due. You sign the entry with your finger or Apple Pencil.</p>
         </div>
         <img class="device ipad" src="../images/ipad-owner-maintenance.webp" width="1600" height="1200" loading="lazy" alt="Owner maintenance on iPad: confirmation that the owner can do preventive maintenance, and common tasks such as oil and filter change with their Part 43 Appendix A(c) references.">
       </article>
@@ -110,19 +120,36 @@
       <article class="feature">
         <div class="feature-copy">
           <h3>ADs matched to your aircraft.</h3>
-          <p>M2 matches airworthiness directives published since 1994 to your airframe, engine, propeller and installed equipment, says why each one was flagged, and asks about equipment an AD depends on, such as a magneto or ELT.</p>
-          <p>M2 suggests; a mechanic decides. Each AD links to the signed entry that complied with it, or the signed not-applicable determination.</p>
+          <p>M2 matches airworthiness directives published since 1994 to your airframe, engine, propeller and installed equipment, says why each one was flagged, summarizes it, and asks about equipment an AD depends on, such as a magneto or ELT. Older ADs can be entered by number, with a link to the FAA's Dynamic Regulatory System.</p>
+          <p>M2 suggests; a mechanic decides. Share an AD with your mechanic from its page. Each AD links to the signed entry that complied with it, or the signed not-applicable determination.</p>
         </div>
-        <img class="device ipad" src="../images/ipad-ads.webp" width="1600" height="1200" loading="lazy" alt="Airworthiness directives on iPad: a list of ADs marked Needs review, with a detail panel explaining why M2 flagged AD 2025-02-11.">
+        <img class="device ipad" src="../images/ipad-ads.webp" width="1600" height="1200" loading="lazy" alt="Airworthiness directives on iPad: ADs marked Needs review, some needing equipment details, with a panel explaining why M2 flagged AD 2025-02-11 and a Share with my mechanic button.">
       </article>
 
       <article class="feature reverse">
         <div class="feature-copy">
           <h3>AI-enabled records, manuals, and documents.</h3>
-          <p>Upload your maintenance manuals, parts catalogs and service letters; they stay in your account and become searchable. A shared library keeps the ADs and 14 CFR Parts 43 and 91 current for everyone.</p>
-          <p><strong>Ask M2</strong> answers questions like <em>"When was the last annual?"</em> from your records and documents only, and shows every source it used.</p>
+          <p>Upload your maintenance manuals, parts catalogs and service letters; they stay in your account and become searchable. A shared library keeps 5,644 ADs and 14 CFR Parts 43 and 91 current for everyone, with advisory circulars to come.</p>
         </div>
-        <img class="device ipad" src="../images/ipad-library.webp" width="1600" height="1200" loading="lazy" alt="Library on iPad: the owner's searchable engine manuals and a shared library of 5,632 airworthiness directives and 14 CFR Parts 43 and 91.">
+        <img class="device ipad" src="../images/ipad-library.webp" width="1600" height="1200" loading="lazy" alt="Library on iPad: the owner's searchable engine manuals, parts catalog and torque spec, and a shared library of 5,644 airworthiness directives and 14 CFR Parts 43 and 91.">
+      </article>
+
+      <article class="feature">
+        <div class="feature-copy">
+          <h3>Ask M2, and see where the answer came from.</h3>
+          <p>Ask <em>"What is the torque for the prop bolts?"</em> and <strong>Ask M2</strong> answers from your own documents: 200–220 in-lbs for the 3/8-24 propeller hub bolts, from your torque spec, page 1.</p>
+          <p>Every answer shows its source: the document, the page and the exact line it was read from, one tap from opening the page itself. Answers come only from your records and documents, and run on the iPad with Apple's on-device model.</p>
+        </div>
+        <img class="device ipad" src="../images/ipad-ask-m2.webp" width="1600" height="1200" loading="lazy" alt="Ask M2 on iPad answering what the torque for the prop bolts is, 200 to 220 inch-pounds, with its source: a bolt torque spec, page 1, the propeller hub bolt table row, and an Open button. Marked Answered on this iPad.">
+      </article>
+
+      <article class="feature reverse">
+        <div class="feature-copy">
+          <h3>See every time we look.</h3>
+          <p><strong>Access by DocuMMent</strong> lists every time DocuMMent staff read your records or changed something on your account, and why. Staff never sign, edit records or sign in as you, and the list is part of your export.</p>
+          <p>Notifications say the tail number and what kind of thing happened, nothing more. Choose which you get: due soon, a new AD that may apply, a mechanic's entry to apply, and shares and transfers.</p>
+        </div>
+        <img class="device ipad" src="../images/ipad-staff-access.webp" width="1600" height="1200" loading="lazy" alt="Access by DocuMMent on iPad: a log of staff access to the owner's records, reading DocuMMent staff haven't read your records or changed anything.">
       </article>
     </div>
   </section>
@@ -132,6 +159,7 @@
     <div class="wrap">
       <h2 class="section-label">Signed entries</h2>
       <p class="section-title">Signed by hand. Sealed for good.</p>
+      <img class="device ipad signing-shot" src="../images/ipad-airframe-logbook.webp" width="1600" height="1200" loading="lazy" alt="Airframe logbook on iPad: an owner's preventive maintenance entry, signed and marked Sealed, unchanged since signing, above a verified entry from a scanned page.">
       <div class="card-grid">
         <div class="card">
           <h3>By hand, on the device</h3>
@@ -273,6 +301,10 @@
       <details>
         <summary>What happens to my records if I leave?</summary>
         <p>Close your account or remove an aircraft and the records become read-only for 30 days, during which you can download the full export package, free. Sold the aircraft to someone on M2? Transfer the record to them instead.</p>
+      </details>
+      <details>
+        <summary>Can DocuMMent staff see my records?</summary>
+        <p>Every time DocuMMent staff read your records or change something on your account, it's listed under Access by DocuMMent, with the reason. Staff never sign, edit records or sign in as you, and the list is included in your export.</p>
       </details>
       <details>
         <summary>Which devices does M2 work on?</summary>
