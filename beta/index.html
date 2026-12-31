@@ -82,7 +82,7 @@
 
     /* Hero */
     .hero { padding: clamp(72px, 12vw, 140px) 0 0; text-align: center; overflow: hidden; }
-    .lockup { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 4px 14px; margin-bottom: clamp(22px, 3vw, 34px); }
+    .lockup { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 4px 14px; margin-top: 28px; }
     .lockup .mm { font-size: clamp(2rem, 4.2vw, 3.4rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1; color: var(--text); }
     .lockup .mm b { color: var(--blue); font-weight: 800; }
     .lockup .by { font-size: clamp(1.1rem, 2vw, 1.6rem); color: var(--muted); font-weight: 500; }
@@ -108,15 +108,11 @@
     .lineup .browser .bar span { font-size: max(9px, .95cqw); padding: .3cqw 4cqw; }
     .lineup .ipad { border-radius: 2.6cqw; border-width: 1cqw; box-shadow: 0 0 0 1px #3a3a3c, 0 2cqw 5cqw rgba(0,0,0,.75); }
     .lineup .phone { width: 100%; border-radius: 2.5cqw; border-width: .7cqw; box-shadow: 0 0 0 1px #3a3a3c, 0 2cqw 5cqw rgba(0,0,0,.75); }
-    .platforms { width: min(1120px, 100% - 48px); margin: clamp(44px, 6vw, 76px) auto 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 3vw, 48px); }
-    .platforms .pf { color: var(--text); font-size: clamp(1.15rem, 1.8vw, 1.45rem); font-weight: 700; letter-spacing: -0.02em; margin-bottom: 8px; }
-    .platforms p { color: var(--muted); font-size: clamp(.98rem, 1.3vw, 1.1rem); line-height: 1.45; text-wrap: balance; }
     @media (max-width: 700px) {
       .lineup { aspect-ratio: 100 / 72; }
       .lineup .d-web { left: 8%; width: 84%; }
       .lineup .d-ipad { width: 56%; }
       .lineup .d-phone { right: 0; width: 22%; }
-      .platforms { grid-template-columns: 1fr; gap: 28px; }
     }
 
     section { position: relative; }
@@ -124,7 +120,7 @@
 
     /* Stakes */
     .stakes .num { font-size: clamp(5.5rem, 19vw, 15rem); font-weight: 800; line-height: .95; letter-spacing: -0.05em; margin: 18px 0 22px; }
-    .stakes .lead { max-width: 26em; margin: 0 auto; }
+    .stakes .eyebrow { font-size: clamp(1.6rem, 3.4vw, 2.6rem); letter-spacing: -0.02em; text-wrap: balance; }
     .stakes .src { margin-top: 28px; font-size: 0.8rem; color: var(--muted); }
     .stakes .src a { color: var(--muted); text-decoration: underline; }
 
@@ -280,9 +276,8 @@
   <!-- Hero -->
   <section class="hero">
     <div class="wrap">
-      <p class="lockup rv"><span class="mm"><b>M</b>y <b>M</b>aintenance</span><span class="by">by <span class="wm">docu<b>mm</b>ent</span></span></p>
       <h1 class="h-hero rv d1">The AI-enabled <span class="grad">digital&#8209;twin and electronic logbook</span> platform for aircraft owners and their mechanics.</h1>
-      <p class="lead rv d2">Scanned, signed and searchable in the <strong>M2</strong> apps for iPad and iPhone, and on the web.</p>
+      <p class="lockup rv d2"><span class="mm"><b>M</b>y <b>M</b>aintenance</span><span class="by">by <span class="wm">docu<b>mm</b>ent</span></span></p>
       <div class="ctas rv d3">
         <a class="pill" href="mailto:hello@documment.com?subject=My%20Maintenance%20beta%20invite">Get an invite</a>
         <a class="more" href="#promise">See how it works</a>
@@ -293,11 +288,6 @@
       <figure class="dev d-ipad rv d2"><div class="ipad"><img src="../images/m2/hero.webp" width="2400" height="1800" alt="M2 on iPad: the dashboard for a 1940 Piper J5A showing No overdue items on record, the oil and filter change due next, total times, and open squawks with Fix it and Defer buttons."></div></figure>
       <figure class="dev d-phone rv d3"><div class="phone"><img src="../images/iphone-dashboard.webp" width="700" height="1517" alt="M2 on iPhone with Tach / Hobbs, Squawk and Log work buttons above the records status and total times."></div></figure>
     </div>
-    <div class="platforms">
-      <div class="rv"><p class="pf">M2 for iPad</p><p>Made for the hangar. Scan logbooks, sign with Apple Pencil, read and log offline.</p></div>
-      <div class="rv d1"><p class="pf">On the web</p><p>The whole platform, in any browser. Your subscription, every aircraft, your mechanic’s access.</p></div>
-      <div class="rv d2"><p class="pf">M2 for iPhone</p><p>Made for the ramp. Tach and Hobbs, squawks, your own maintenance and Ask&nbsp;M2.</p></div>
-    </div>
   </section>
 
   <!-- Stakes -->
@@ -305,7 +295,6 @@
     <div class="wrap">
       <p class="eyebrow rv">Missing logbooks can cut an airplane’s value by</p>
       <p class="num grad rv d1">40–60%</p>
-      <p class="lead rv d2">Decades of history, one coffee spill from gone. <strong>Most of it lives in a flight bag.</strong></p>
       <p class="src rv d3">Appraiser estimate, <a href="https://vref.com/?p=47696" rel="noopener">VREF Aircraft Value Reference</a>.</p>
     </div>
   </section>
