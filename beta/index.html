@@ -116,6 +116,7 @@
 
     section { position: relative; }
     .pad { padding: clamp(96px, 14vw, 180px) 0; }
+    #scan { scroll-margin-top: calc(-1 * clamp(96px, 14vw, 180px)); } /* land on the heading, not the top padding, like the other sections */
 
     /* Stakes */
     .stakes .num { font-size: clamp(5.5rem, 19vw, 15rem); font-weight: 800; line-height: .95; letter-spacing: -0.05em; margin: 18px 0 22px; }
