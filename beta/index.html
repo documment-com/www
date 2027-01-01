@@ -56,12 +56,12 @@
     .gnav { position: sticky; top: 0; z-index: 50; height: 52px; background: rgba(0,0,0,.72); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--line); }
     .gnav .wrap { height: 100%; display: flex; align-items: center; gap: 28px; }
     .gnav .wm { font-size: 1.2rem; }
-    .gnav nav { display: flex; gap: 28px; margin-left: auto; }
+    .gnav nav { display: flex; gap: clamp(16px, 2.4vw, 28px); margin-left: auto; }
     .gnav nav a { color: #d2d2d7; font-size: 0.8rem; }
     .gnav nav a:hover { color: #fff; text-decoration: none; }
     .pill { display: inline-flex; align-items: center; justify-content: center; background: var(--blue); color: #04101f; font-weight: 600; border-radius: 980px; padding: 12px 24px; font-size: 1.05rem; transition: filter .2s, transform .2s; }
     .pill:hover { text-decoration: none; filter: brightness(1.1); }
-    .pill.sm { padding: 6px 14px; font-size: 0.8rem; }
+    .pill.sm { padding: 6px 14px; font-size: 0.8rem; white-space: nowrap; }
     .more { font-size: 1.05rem; }
     .more::after { content: " ›"; }
 
@@ -265,6 +265,7 @@
       <a href="#web">Web</a>
       <a href="#mobile">Mobile</a>
       <a href="#safeguarded">Safeguarded</a>
+      <a href="#privacy">Privacy</a>
       <a href="#pricing">Pricing</a>
     </nav>
     <a class="pill sm" href="mailto:hello@documment.com?subject=My%20Maintenance%20beta%20invite">Get an invite</a>
@@ -504,7 +505,7 @@
   </section>
 
   <!-- Privacy -->
-  <section class="chapter pad" style="padding-top:0">
+  <section id="privacy" class="chapter pad" style="padding-top:0">
     <div class="wrap">
       <div class="head">
         <h2 class="h-xl rv d1">We can’t see your logs.<br>Unless you invite us.</h2>
@@ -515,11 +516,6 @@
           <h3>You turn it on.</h3>
           <p>For a day, a week or a month. It ends by itself, or whenever you turn it off.</p>
           <div class="art"><img src="../images/m2/web-support.webp" width="1800" height="308" loading="lazy" alt="The DocuMMent support setting on the web: let support read this aircraft's records for 1 day, 7 days or 30 days, with a Turn on button."></div>
-        </div>
-        <div class="tile full rv">
-          <h3>You see every look.</h3>
-          <p>What we read, when and why, listed for you and carried in your export.</p>
-          <div class="art narrow"><img src="../images/m2/access.webp" width="1158" height="612" loading="lazy" alt="Access by DocuMMent: a log of staff access to your records, reading DocuMMent staff haven't read your records or changed anything."></div>
         </div>
       </div>
     </div>
